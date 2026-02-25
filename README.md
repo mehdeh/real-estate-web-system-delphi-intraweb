@@ -7,7 +7,8 @@ A web-based real estate information system designed and implemented as a B.Sc. t
 - **Mehdi Dehghani Firoozabadi**
 - **Azadeh Soleimaninejad**
 
-**Thesis title:** *Design and Implementation of a Real Estate Web System*
+**Thesis title:** *Design and Implementation of a Real Estate Web System*  
+**Supervisor:** *Dr. Majid Nickzar* (Yazd University)
 
 ---
 
@@ -41,27 +42,35 @@ The project targets **Delphi with IntraWeb** as available around 2005 (e.g. VER1
 ## Project Structure
 
 ```
-BankAmlak/
-├── BankAmlak.dpr          # Main program (standalone HTTP server)
-├── Project1.dpr           # Alternative entry (ISAPI deployment)
-├── ServerMain.pas/dfm     # Standalone server form (port, SSL, session stats)
-├── ServerController.pas   # IW server controller & session creation
-├── UserSessionUnit.pas    # Per-user session, DB tables, frame navigation
-├── Main.pas/dfm           # Main IntraWeb form (menu, regions, frames)
-├── TypeNew.pas            # Enums: user kinds, frame IDs
-├── Login.pas/dfm          # Login / logout / new user
-├── SearchSimple.pas/dfm   # Property search (location, type, transaction)
-├── Sepordan.pas/dfm       # Property submission/edit (Melk, Address, photos)
-├── UserInfo.pas/dfm       # New user registration
-├── Contact.pas/dfm       # Contact form (comments)
-├── ViewContact.pas/dfm    # Admin: view contact messages
-├── UsersFrame.pas/dfm     # Admin: users management
-├── Ghavanin.pas/dfm       # Laws/regulations (text content)
-├── Ajans.pas/dfm          # Agencies list/detail
-├── About.pas/dfm          # About page
-├── FrameAddress.pas/dfm   # Shared address (Ostan/Shahrestan/Region/Street)
-├── Files/                 # Static assets (images, scripts, Ghavanin texts)
-└── ModelSupport/          # Model/config files (e.g. txvpck)
+real-estate-web-system-delphi-intraweb/
+├── scr/
+│   ├── BankAmlak.dpr          # Main program (standalone HTTP server)
+│   ├── Project1.dpr           # Alternative entry (ISAPI deployment)
+│   ├── ServerMain.pas/dfm     # Standalone server form (port, SSL, session stats)
+│   ├── ServerController.pas   # IW server controller & session creation
+│   ├── UserSessionUnit.pas    # Per-user session, DB tables, frame navigation
+│   ├── Main.pas/dfm           # Main IntraWeb form (menu, regions, frames)
+│   ├── TypeNew.pas            # Enums: user kinds, frame IDs
+│   ├── Login.pas/dfm          # Login / logout / new user
+│   ├── SearchSimple.pas/dfm   # Property search (location, type, transaction)
+│   ├── Sepordan.pas/dfm       # Property submission/edit (Melk, Address, photos)
+│   ├── UserInfo.pas/dfm       # New user registration
+│   ├── Contact.pas/dfm        # Contact form (comments)
+│   ├── ViewContact.pas/dfm    # Admin: view contact messages
+│   ├── UsersFrame.pas/dfm     # Admin: users management
+│   ├── Ghavanin.pas/dfm       # Laws/regulations (text content)
+│   ├── Ajans.pas/dfm          # Agencies list/detail
+│   ├── About.pas/dfm          # About page
+│   ├── FrameAddress.pas/dfm   # Shared address (Ostan/Shahrestan/Region/Street)
+│   ├── Component.dpk          # Delphi package for components
+│   ├── IWLabelM.pas           # Custom IntraWeb label component
+│   ├── IWButtontest.pas       # Test unit for buttons (legacy)
+│   ├── UpToMenu.bmp           # UI bitmap asset
+│   └── zlib.dll               # Dependency used by the application
+├── Files/                     # Static assets (images, JS, Ghavanin texts)
+├── ModelSupport/              # Model/config files (e.g. txvpck)
+├── Data/                      # Database files (MDF/LDF)
+└── README.md
 ```
 
 ---
