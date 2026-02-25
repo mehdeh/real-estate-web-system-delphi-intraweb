@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<TgConfig Version="3" SubLevelDisabled="False">
+  <Option Name="namespaceFolder.Main" Type="System.String" Value="" IsBrowsable="False" />
+  <Option Name="namespaceFolder.Project1" Type="System.String" Value="" IsBrowsable="False" />
+  <Option Name="namespaceFolder.MainFrame" Type="System.String" Value="" IsBrowsable="False" />
+  <Option Name="namespaceFolder.FrameAddress" Type="System.String" Value="" IsBrowsable="False" />
+  <Option Name="namespaceFolder.Ajans" Type="System.String" Value="" IsBrowsable="False" />
+  <Option Name="Gendoc.OutputFolder" Type="System.String" Value="D:\Documents and Settings\user\Desktop\out\doc" IsBrowsable="False" />
+  <Option Name="Gendoc.NavigationTree" Type="System.Boolean" Value="True" IsBrowsable="False" />
+  <Option Name="Gendoc.Images" Type="System.Boolean" Value="True" IsBrowsable="False" />
+  <Option Name="Gendoc.LaunchBrowser" Type="System.Boolean" Value="True" IsBrowsable="False" />
+  <Option Name="namespaceFolder.Contact" Type="System.String" Value="" IsBrowsable="False" />
+  <Option Name="namespaceFolder.UserSessionUnit" Type="System.String" Value="" IsBrowsable="False" />
+  <Option Name="namespaceFolder.About" Type="System.String" Value="" IsBrowsable="False" />
+  <Option Name="namespaceFolder.Ghavanin" Type="System.String" Value="" IsBrowsable="False" />
+  <Option Name="namespaceFolder.SearchAdvanced" Type="System.String" Value="" IsBrowsable="False" />
+  <Option Name="namespaceFolder.SearchSimple" Type="System.String" Value="" IsBrowsable="False" />
+  <Option Name="namespaceFolder.Sepordan" Type="System.String" Value="" IsBrowsable="False" />
+  <Option Name="namespaceFolder.UserInfo" Type="System.String" Value="" IsBrowsable="False" />
+  <Option Name="namespaceFolder.ServerController" Type="System.String" Value="" IsBrowsable="False" />
+</TgConfig>
